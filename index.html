@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru" data-theme="morning">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="От трендов к человеку. Три визуальные концепции интерьерного гида Amigo 2027.">
+  <meta name="color-scheme" content="light dark">
+  <title>AMIGO / От трендов к человеку</title>
+  <link rel="icon" href="assets/amigo-dark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>const look = new URLSearchParams(location.search).get('look'); if (['morning','evening','color'].includes(look)) document.documentElement.dataset.theme = look;</script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#story">К содержанию</a>
+  <aside class="comparison" aria-label="Выбор стилистики">
+    <span class="comparison-label">AMIGO <span></span> ПРЕДПРОСМОТР</span>
+    <div class="looks" role="group" aria-label="Стилистики">
+      <button type="button" data-look="morning" aria-pressed="true"><i></i>Мягкий свет</button>
+      <button type="button" data-look="evening" aria-pressed="false"><i></i>Свет и тень</button>
+      <button type="button" data-look="color" aria-pressed="false"><i></i>Живой цвет</button>
+    </div>
+    <span class="comparison-edition">ГИД 2027</span>
+  </aside>
+  <main>
+    <section class="hero scene" id="top" aria-labelledby="headline">
+      <div class="hero-image theme-image" aria-hidden="true"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-motion" aria-hidden="true"></div>
+      <header class="masthead">
+        <a href="#top" class="brand" aria-label="Amigo — начало"><img src="assets/amigo.svg" alt="AMIGO" width="104" height="46"></a>
+        <nav aria-label="Главное меню"><a href="#story">О гиде</a><a href="#chapters">Истории</a><a class="outline" href="#light">Примерить свет</a></nav>
+      </header>
+      <div class="hero-main shell">
+        <div class="hero-card">
+          <p class="eyebrow"><span></span> Эволюция взгляда</p>
+          <h1 id="headline">От трендов<br>к человеку</h1>
+          <p class="hero-copy">Смотрим на коллекцию через образ жизни, привычки и потребности человека.</p>
+          <a class="button primary" href="#story">Открыть гид</a>
+        </div>
+      </div>
+      <div class="hero-footer"><a href="#story"><span class="scroll-mark" aria-hidden="true"></span> Листайте гид</a><span>AMIGO TREND GUIDE <b>2027</b></span></div>
+    </section>
+
+    <section class="story shell" id="story" aria-labelledby="story-title">
+      <div class="story-intro reveal">
+        <p class="eyebrow"><span></span> О гиде</p>
+        <h2 id="story-title">Каким вы хотите<br>видеть свой дом?</h2>
+      </div>
+      <div class="story-copy reveal">
+        <p>Интерьерные тренды рождаются в моде, архитектуре и предметном дизайне. Дома каждый примеряет их к своим привычкам и распорядку дня.</p>
+        <p>В этом году мы смотрим на коллекцию AMIGO через повседневные истории. За каждой — человек, его окно и свой способ впустить свет.</p>
+      </div>
+    </section>
+
+    <section id="chapters" class="chapters" aria-labelledby="chapter-title">
+      <div class="chapter-frame scene">
+        <div class="chapter-image theme-image" aria-hidden="true"></div>
+        <div class="chapter-card reveal">
+          <p class="eyebrow"><span></span> История 01</p>
+          <h2 id="chapter-title">Функциональная<br>базовая классика</h2>
+          <p class="character">Прагматичный рационалист</p>
+          <p>Дом, в котором легко выдохнуть. Чистые линии, спокойные фактуры и простая в уходе солнцезащита, которая вписывается в архитектуру окна.</p>
+          <button class="button outline" type="button" data-chapter="classic">Читать историю</button>
+        </div>
+      </div>
+      <div class="material shell">
+        <figure class="material-photo reveal">
+          <img src="assets/fabric.webp" alt="Белые рулонные шторы «Турин» на окнах в интерьере" width="1400" height="876" loading="lazy">
+          <img class="material-detail" src="assets/turin-detail.webp" alt="Белая ткань «Турин» крупным планом" width="1125" height="845" loading="lazy">
+        </figure>
+        <div class="material-copy reveal">
+          <p class="eyebrow"><span></span> Ткани и фактуры</p>
+          <h2>Турин белый</h2>
+          <p>Рулонная штора из ткани «Турин» 0225. Белое полотно с лёгкой фактурой рассеивает дневной свет. В коллекции также есть светло-бежевый 2261 и серый 1852.</p>
+          <ul class="swatches" aria-label="Оттенки ткани «Турин»">
+            <li><img src="assets/turin-white.webp" alt="" width="444" height="444" loading="lazy">0225 · Белый</li>
+            <li><img src="assets/turin-beige.webp" alt="" width="367" height="368" loading="lazy">2261 · Светло-бежевый</li>
+            <li><img src="assets/turin-gray.webp" alt="" width="367" height="367" loading="lazy">1852 · Серый</li>
+          </ul>
+          <a class="button primary" href="https://shop.amigo.ru/rulonnye-shtory/rulonnye-tkani/?PAGEN_5=3&amp;sort=propertysort_PRICE_CATEGORY" target="_blank" rel="noopener">Найти «Турин» 0225 в каталоге</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="light-section" id="light" aria-labelledby="light-title">
+      <div class="shell light-layout">
+        <div class="light-copy">
+          <div class="light-intro">
+            <p class="eyebrow"><span></span> Свет в интерьере</p>
+            <h2 id="light-title">Сколько света<br>нужно вам?</h2>
+            <p>Опустите верхний край плиссе или поднимите нижний. Потяните за ручки на окне или используйте два ползунка.</p>
+          </div>
+          <div class="light-controls">
+            <label for="pleat-top">Открыть сверху <output for="pleat-top">21%</output></label>
+            <input id="pleat-top" type="range" min="0" max="90" value="21">
+            <label for="pleat-bottom">Открыть снизу <output for="pleat-bottom">22%</output></label>
+            <input id="pleat-bottom" type="range" min="0" max="90" value="22">
+          </div>
+          <div class="light-presets" role="group" aria-label="Положения шторы плиссе">
+            <button type="button" data-top="0" data-bottom="0" aria-pressed="false">Закрыть окно</button>
+            <button type="button" data-top="42" data-bottom="0" aria-pressed="false">Свет сверху</button>
+            <button type="button" data-top="0" data-bottom="55" aria-pressed="false">Свет снизу</button>
+            <button type="button" data-top="21" data-bottom="22" aria-pressed="true">С двух сторон</button>
+          </div>
+        </div>
+        <div class="light-demo reveal">
+          <div class="demo-light" aria-hidden="true"></div>
+          <div class="demo-window" aria-hidden="true">
+            <div class="demo-fabric"></div>
+            <div class="demo-rail demo-rail-top" data-edge="top"><span></span></div>
+            <div class="demo-rail demo-rail-bottom" data-edge="bottom"><span></span></div>
+          </div>
+          <p class="demo-status">Открыто с двух сторон</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="more shell" aria-labelledby="more-title">
+      <p class="eyebrow"><span></span> Продолжение гида</p>
+      <h2 id="more-title">Ещё три истории</h2>
+      <div class="story-grid">
+        <button type="button" class="story-tile" data-chapter="rhythm"><span class="tile-image tile-rhythm"></span><span class="tile-caption"><small>Работа и отдых</small><strong>Дом в своём ритме</strong><span>Читать <b>+</b></span></span></button>
+        <button type="button" class="story-tile" data-chapter="privacy"><span class="tile-image tile-privacy"></span><span class="tile-caption"><small>Сон и приватность</small><strong>Право на тишину</strong><span>Читать <b>+</b></span></span></button>
+        <button type="button" class="story-tile" data-chapter="self"><span class="tile-image tile-self"></span><span class="tile-caption"><small>Фактура и цвет</small><strong>Дом как автопортрет</strong><span>Читать <b>+</b></span></span></button>
+      </div>
+    </section>
+
+    <footer class="footer"><div class="shell footer-inner">
+      <div><p class="eyebrow"><span></span> AMIGO / 2027</p><h2>Найдите свой свет.</h2></div>
+      <a class="button primary" href="https://shop.amigo.ru/catalog/" target="_blank" rel="noopener">Открыть каталог AMIGO</a>
+    </div></footer>
+  </main>
+
+  <dialog id="chapter-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-image" aria-hidden="true"></div>
+    <form method="dialog"><button class="close" aria-label="Закрыть историю" autofocus>×</button></form>
+    <div class="dialog-body">
+      <p class="eyebrow" id="dialog-label"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-person"></p>
+      <p class="dialog-copy"></p>
+      <p class="dialog-material"></p>
+      <a class="button primary dialog-link" target="_blank" rel="noopener"></a>
+    </div>
+  </dialog>
+</body>
+</html>
